@@ -1,0 +1,33 @@
+# Zig 构建产物
+zig-out/
+zig-cache/
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.dylib
+
+# 编辑器文件
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# 临时文件
+*.tmp
+*.log
+
+# Cursor/SpecStory 相关（可选，根据需要调整）
+.specstory/history/
+.cursorindexingignore
+
+# 测试覆盖率
+*.profraw
+
+# 本地配置文件
+.env
+.env.local
+
